@@ -1,0 +1,35 @@
+Introduction to Artificial Intelligence
+
+Artificial intelligence, often called AI, is a field of computer science that focuses on building systems that can perform tasks that usually require human intelligence. These tasks include understanding language, recognizing images, solving problems, and making predictions.
+
+Machine Learning
+
+Machine learning is a branch of artificial intelligence. It enables computers to learn patterns from data instead of relying only on rules written by a programmer. A machine learning model is trained using examples. After training, the model can use what it has learned to make predictions on new data.
+
+Deep Learning
+
+Deep learning is a part of machine learning that uses neural networks with multiple layers. These networks can learn complex patterns from large amounts of data. Deep learning is commonly used in image recognition, speech recognition, natural language processing, and recommendation systems.
+
+Natural Language Processing
+
+Natural language processing, or NLP, helps computers work with human language. NLP applications include translation, text classification, sentiment analysis, question answering, and chatbots. Language models learn statistical patterns in text and can generate or interpret natural-language responses.
+
+Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation, also known as RAG, combines information retrieval with text generation. A RAG application first searches a collection of documents for information relevant to a user's question. It then provides the retrieved passages to a language model as context. The language model uses that context to produce an answer.
+
+Document Loading and Chunking
+
+A document loader reads content from a source such as a text file or PDF. The loaded content can be divided into smaller pieces called chunks. Chunking makes it easier to index and retrieve specific passages. A chunk size controls the approximate length of each piece, while chunk overlap preserves some text between neighboring chunks so that context is not lost at boundaries.
+
+Embeddings and Vector Search
+
+An embedding model converts text into a list of numerical values called a vector. Texts with related meanings often have vectors that are close to one another in the embedding space. A vector database can store these vectors together with the original text and metadata. When a user submits a question, the application embeds the question and searches for document vectors that are similar.
+
+Why RAG Is Useful
+
+A language model may not know the contents of a private document collection. RAG allows an application to retrieve relevant passages from that collection at question time. This can make answers more relevant to the supplied documents. The quality of a RAG system depends on several factors, including document quality, chunking strategy, embedding model, retrieval method, and the language model.
+
+Example
+
+Suppose a student uploads a textbook and asks, "What is the difference between machine learning and deep learning?" The application searches the textbook for relevant passages, retrieves the sections that explain both concepts, and sends those passages with the question to the language model. The model then writes an answer grounded in the retrieved content.
